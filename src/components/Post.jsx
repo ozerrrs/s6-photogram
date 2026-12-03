@@ -4,7 +4,8 @@ import PostComment from "./PostComment";
 
 /* PostList componentı bu componenta props olarak ne gönderiyor, incele ve kodun geri kalanını buna göre düzenle.
 key={postData.id} item={postData} onClap={clapAction} */
-export default function Post(/* burada ne olmalı? */ key, item, onClap) {
+export default function Post(props) {
+  const { key, item, onClap } = props;
   return (
     <div className="post">
       <img src={item.imageUrl} /> {/* imageUrl */}
@@ -13,9 +14,9 @@ export default function Post(/* burada ne olmalı? */ key, item, onClap) {
         <span>&middot;</span>
         <span className="post-date">{item.timestamp}</span> {/* timestamp */}
         {/* buttona onClick ver, burada onClap'i post'un id'sini vererek kullan. */}
-        <button className="post-clap"  onClick={() => onClap(key)}>
+        <button className="post-clap" onClick={() => onClap(item.id)}>
           <HandsClappingIcon />
-          <span></span> {/* claps sayısı */  item.claps} 
+          <span>{item.claps} </span>
         </button>
       </div>
       <div className="post-comments">
@@ -26,8 +27,8 @@ export default function Post(/* burada ne olmalı? */ key, item, onClap) {
           - map metodu ve key kullanımını PostList dosyasından öğrenebilirsin.
           - PostComment'e props olarak 1 tane veri göndermen bekleniyor. Ne göndermelisin? sampleData'yı inceleyerek bulabilirsin.
         */}
-        {item.comments.map((comment) => (  
-       <PostComment key={comment.id} comment={comment} />
+        {item.comments.map((comment) => (
+          <PostComment key={comment.id} comment={comment} />
         ))}
       </div>
     </div>

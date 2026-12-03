@@ -35,7 +35,7 @@ function App() {
         görmek için PostList dosyasını incele.
          const { items, clapAction } = props;
       */}
-      <PostList posts={place} onClap={handleClap} />
+      <PostList items={place} clapAction={handleClap} />{" "}
     </div>
   );
 }
