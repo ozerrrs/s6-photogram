@@ -1,0 +1,33 @@
+{
+  "stats": "1 passed, 6 failed out of 7",
+  "tests": [
+    {
+      "name": "PostList componentı import edilip kullanılmış mı?",
+      "state": "pass"
+    },
+    {
+      "name": "PostList componentına doğru data propsu iletilmiş mi?",
+      "state": "fail"
+    },
+    {
+      "name": "App, PostList'e clapAction props'unu aktarıyor mu?",
+      "state": "fail"
+    },
+    {
+      "name": "Post componenti doğru propsları alıp kullanıyor mu?",
+      "state": "fail"
+    },
+    {
+      "name": "Post componentı tüm postları ve clap butonlarını görüntülüyor mu?",
+      "state": "fail"
+    },
+    {
+      "name": "Clap butonuna tıklandığında doğru sayıyı arttırıyor mu?",
+      "state": "fail"
+    },
+    {
+      "name": "Doğru yorumları görüntülüyor mu?",
+      "state": "fail"
+    }
+  ]
+}
